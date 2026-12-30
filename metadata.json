@@ -1,0 +1,6 @@
+{
+  "name": "Private Together",
+  "description": "A private, two-person synchronized movie-watching room with chunked uploads, range streaming, real-time playback sync, and integrated chat.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": []
+}
